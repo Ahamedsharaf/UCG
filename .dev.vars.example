@@ -1,0 +1,5 @@
+# All optional. Set a strong access code before enabling a shared key.
+FACTORY_ACCESS_CODE=
+CONTEXT_DEV_API_KEY=
+YOUART_API_KEY=
+OPENAI_API_KEY=
